@@ -1060,6 +1060,14 @@ section .bar>div:first-child::before{content:"";position:absolute;width:340px;he
 /* roots */
 .roots{position:relative;overflow:hidden;padding:46px 34px;text-align:center;background:linear-gradient(160deg,#fff,var(--rose-s) 60%,var(--sun-s))}
 .roots .lede{margin:12px auto 0;max-width:560px}
+.hpw{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:26px auto 0;max-width:980px;text-align:left;position:relative}
+.hpst{background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:16px;padding:14px 14px 15px;display:grid;gap:5px;align-content:start;transition:transform .3s,box-shadow .3s}
+.hpst:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(120,80,60,.12)}
+.hpst b{font:700 15px/1.3 var(--sans);color:var(--ink)}.hpst small{font-size:13.5px;line-height:1.45;color:var(--ink-2,#5a5560)}
+.hpn{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 13px var(--sans);color:#fff;background:linear-gradient(135deg,#C98A2B,#C2557A)}
+.hpst:nth-child(2) .hpn{background:linear-gradient(135deg,#C98A2B,#E0A93E)}
+.hpnote{margin:14px auto 0;font-size:13.5px;color:var(--ink-2,#5a5560);max-width:560px}
+
 .rglow{position:absolute;left:50%;top:100%;width:680px;height:680px;margin-left:-340px;margin-top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(201,138,43,.35),rgba(194,85,122,.15) 40%,transparent 70%);animation:efloat 6s ease-in-out infinite;pointer-events:none}
 .roots>div:last-child{position:relative}
 
