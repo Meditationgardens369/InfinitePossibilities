@@ -1211,6 +1211,31 @@ section .bar>div:first-child::before{content:"";position:absolute;width:340px;he
 .bzdlg .bznotes div{display:grid;grid-template-columns:26px 1fr;gap:2px 10px;font-size:13.5px}
 .bzdlg .bznotes .av{width:26px;height:26px;font-size:11px}
 .bzdlg .bznotes small{grid-column:2;color:var(--faint);font-size:11.5px}
+.bzdlg .bzdtabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:16px;overflow-x:auto}
+.bzdlg .bzdtabs button{border:0;background:none;padding:10px 14px;font:600 13.5px var(--sans);color:var(--muted);cursor:pointer;display:inline-flex;gap:7px;align-items:center;border-bottom:2.5px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.bzdlg .bzdtabs button svg{width:16px;height:16px}
+.bzdlg .bzdtabs button span{font-size:11px;background:var(--bloom-s);color:var(--bloom-d);border-radius:99px;padding:1px 7px}
+.bzdlg .bzdtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--bloom)}
+.bzdlg .bzmeter{height:8px;border-radius:99px;background:var(--paper2);overflow:hidden}
+.bzdlg .bzmeter span{display:block;height:100%;background:linear-gradient(90deg,#9B7CC9,#2F7D62);border-radius:99px;transition:width .5s}
+.bzdlg .bzmt{display:block;color:var(--muted);font-size:12.5px;margin:6px 0 10px}
+.bzdlg .bzchks{display:flex;flex-direction:column;gap:6px}
+.bzdlg .bzck{display:flex;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);background:#fff;border-radius:11px;padding:8px 10px;font:500 13.5px var(--sans);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
+.bzdlg .bzck span{width:22px;height:22px;border-radius:50%;border:2px solid var(--line2);display:grid;place-items:center;flex:0 0 22px;color:#fff}
+.bzdlg .bzck span svg{width:13px;height:13px}
+.bzdlg .bzck[aria-pressed=true]{background:#EEF4F1;border-color:#BFDCCB}
+.bzdlg .bzck[aria-pressed=true] span{background:#2F7D62;border-color:#2F7D62}
+.bzdlg .bzck[aria-pressed=false] span svg{opacity:0}
+.bzdlg .bzsec{margin-bottom:14px}
+.bzdlg .bzsec h5{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 5px;display:flex;align-items:center;justify-content:space-between}
+.bzdlg .bzsec p,.bzdlg .bzsec li,.bzdlg .bzol li,.bzdlg .bzul li{font-size:13.8px;line-height:1.5}
+.bzdlg .bzsec ul,.bzdlg .bzsec ol,.bzdlg .bzol,.bzdlg .bzul{margin:0;padding-left:18px}
+.bzdlg .bzsec li+li,.bzdlg .bzol li+li,.bzdlg .bzul li+li{margin-top:4px}
+.bzdlg .bzsec a{color:var(--bloom-d)}
+.bzdlg .bzcopy{border:1px solid var(--line2);background:#fff;border-radius:99px;padding:3px 9px;font:600 11px var(--sans);letter-spacing:0;text-transform:none;color:var(--ink);cursor:pointer;display:inline-flex;gap:4px;align-items:center}
+.bzdlg .bzcopy svg{width:12px;height:12px}
+#biz .bzrd{font:700 10.5px var(--sans);border-radius:99px;padding:2px 7px;background:#EEF4F1;color:#2F7D62}
+#biz .bzrd.go{background:#2F7D62;color:#fff}
 .bzdlg .bzfoot{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-top:18px}
 /* ================= First win: prospects ================= */
 #firstwin .pwrap{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;margin-top:26px;align-items:start}
