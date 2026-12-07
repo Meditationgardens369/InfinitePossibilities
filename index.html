@@ -1162,10 +1162,26 @@ section .bar>div:first-child::before{content:"";position:absolute;width:340px;he
 .bzdlg .bzx{margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;cursor:pointer;flex:0 0 38px}
 .bzdlg .bzx svg{width:18px;height:18px}
 .bzdlg .bzdb{padding:4px 26px 26px}
-.bzdlg .bzstages{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
-.bzdlg .bzstages button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font:600 12.5px var(--sans);color:var(--muted);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
-.bzdlg .bzstages button svg{width:14px;height:14px}
-.bzdlg .bzstages button[aria-pressed=true]{background:var(--bloom);border-color:var(--bloom);color:#fff}
+.bzdlg .bzsteplbl{font:700 11.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--bloom);margin-bottom:10px;display:flex;justify-content:space-between;gap:10px}
+.bzdlg .bzsteplbl span{letter-spacing:0;text-transform:none;font-weight:500;color:var(--faint)}
+.bzdlg .bzstages{position:relative;display:grid;grid-template-columns:repeat(7,1fr) 1.1fr;gap:0;margin-bottom:14px}
+.bzdlg .bzstages::before{content:"";position:absolute;left:6.2%;right:19.8%;top:19px;height:3px;border-radius:3px;background:var(--line2)}
+.bzdlg .bzstages::after{content:"";position:absolute;left:6.2%;top:19px;height:3px;border-radius:3px;background:var(--bloom);width:calc((74% / 6) * var(--p));transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.bzdlg .bzstages button{position:relative;z-index:1;border:0;background:none;padding:0 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11.5px/1.2 var(--sans);color:var(--muted);text-align:center}
+.bzdlg .bzsd{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid var(--line2);color:var(--muted);transition:transform .25s,background .25s,border-color .25s,box-shadow .25s}
+.bzdlg .bzsd svg{width:17px;height:17px}
+.bzdlg .bzstages button:hover .bzsd{transform:translateY(-2px);border-color:var(--bloom)}
+.bzdlg .bzstages button.past .bzsd{background:var(--bloom-s);border-color:var(--bloom);color:var(--bloom-d)}
+.bzdlg .bzstages button[aria-pressed=true] .bzsd{background:var(--bloom);border-color:var(--bloom);color:#fff;transform:scale(1.12);box-shadow:0 8px 20px -8px rgba(75,52,112,.8)}
+.bzdlg .bzstages button[aria-pressed=true]{color:var(--ink)}
+.bzdlg .bzstages button.park{border-left:1px dashed var(--line2);margin-left:6px}
+.bzdlg .bzstages button.park[aria-pressed=true] .bzsd{background:#9A92A6;border-color:#9A92A6}
+@media(max-width:720px){.bzdlg .bzstages{grid-template-columns:repeat(4,1fr);row-gap:14px}.bzdlg .bzstages::before,.bzdlg .bzstages::after{display:none}.bzdlg .bzstages button.park{border:0;margin:0}}
+.bzdlg .bzguide{display:flex;gap:12px;align-items:flex-start;background:linear-gradient(135deg,var(--bloom-s),#fff);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:18px;animation:bzpop .4s ease}
+.bzdlg .bzguide svg{width:20px;height:20px;flex:0 0 20px;color:#C98A2B;margin-top:1px}
+.bzdlg .bzguide b{display:block;font-size:14px;margin-bottom:2px}
+.bzdlg .bzguide span{font-size:13.5px;color:var(--ink)}
+@keyframes bzpop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .bzdlg .bzdg{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:720px){.bzdlg .bzdg{grid-template-columns:1fr}}
 .bzdlg .bzbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
